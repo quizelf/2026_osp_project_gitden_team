@@ -1,5 +1,15 @@
 # 깃든마켓
 
+> 이 레포는 오픈SW플랫폼 수업 팀 프로젝트를 기록용으로 포크한 것입니다.
+> 원본 레포: [juanxiu/2026_osp_project_gitden_team](https://github.com/juanxiu/2026_osp_project_gitden_team)
+
+## 담당 역할 (김현서)
+
+- **오늘의 룰렛**: 프론트엔드
+- **커미션 요청 페이지**: 백엔드
+- **로그인**: UI 디자인 및 구현 (HTML/CSS)
+
+
 오픈소프트웨어플랫폼 팀 프로젝트입니다. 회원가입, 룰렛, 내 방, 리뷰는 Flask와 Firebase Realtime Database를 사용합니다.
 
 | 화면 | 파일 |
